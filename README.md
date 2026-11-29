@@ -24,7 +24,7 @@ The form shows the answer, the query that ran, the rows (a plain table) and the 
 FactQL publishes a read-only sample key. It works for the **server form only**.
 
 ```bash
-git clone <this repo> factql-nextjs-starter && cd factql-nextjs-starter
+git clone https://github.com/factql/factql-nextjs-starter.git factql-nextjs-starter && cd factql-nextjs-starter
 npm install
 cp .env.example .env.local
 curl -s https://api.factql.ai/sample
